@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Navisworks-free test harness: builds the workbook from a TSV fixture using the
+       same Core/*.cs the plugin compiles. Default net48 (matches the plugin runtime);
+       -p:FixtureTfm=net8.0 for a non-Windows machine. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <FixtureTfm Condition="'$(FixtureTfm)' == ''">net48</FixtureTfm>
+    <TargetFramework>$(FixtureTfm)</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Numerics" />
+  </ItemGroup>
+</Project>

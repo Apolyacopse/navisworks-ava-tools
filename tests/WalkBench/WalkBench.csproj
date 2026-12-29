@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Runs the plugin's real Selection Tree reader (Plugin\SelectionTreeReader.cs + NavisworksElementReader.cs) against a
+       working fake of the Navisworks API (FakeNavis.cs): new wrapper per Parent / Children access, every API call
+       counted, ModelItem hash code switchable to a deliberately weak one. -p:ReaderSource=... builds an older reader. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <FixtureTfm Condition="'$(FixtureTfm)' == ''">net8.0</FixtureTfm>
+    <TargetFramework>$(FixtureTfm)</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ReaderSource Condition="'$(ReaderSource)' == ''">..\..\src\CategoryParameterExport\Plugin\SelectionTreeReader.cs</ReaderSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs;FakeNavis.cs;TransparencyTest.cs;FakeCom.cs;IfcWalkTest.cs;CollectTest.cs;PictureTest.cs;SourceTest.cs;DemoModel.cs" />
+    <Compile Include="..\NavisApiStub\ComInterop\ComInterop.cs" Link="Fake\ComInterop.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\IfcElementWalker.cs" Link="Plugin\IfcElementWalker.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\IfcGeometryReader.cs" Link="Plugin\IfcGeometryReader.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\TransparencyEngine.cs" Link="Plugin\TransparencyEngine.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\TypePictures.cs" Link="Plugin\TypePictures.cs" />
+    <Compile Include="$(ReaderSource)" Link="Plugin\SelectionTreeReader.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\NavisworksElementReader.cs" Link="Plugin\NavisworksElementReader.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\ObjectRules.cs" Link="Plugin\ObjectRules.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\ElementCollector.cs" Link="Plugin\ElementCollector.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.IO.Compression" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AVA Tools ribbon tab. Button Id values must match the [Command] ids in Plugin\AvaToolsRibbon.cs. -->
+<RibbonControl
+    x:Uid="ID_AvaTools_Control"
+    xmlns="clr-namespace:Autodesk.Windows;assembly=AdWindows"
+    xmlns:local="clr-namespace:Autodesk.Navisworks.Gui.Roamer.AIRLook;assembly=navisworks.gui.roamer"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <RibbonTab Id="ID_AvaTools_Tab" KeyTip="AV">
+    <RibbonPanel x:Uid="ID_AvaTools_DataExport_Panel">
+      <RibbonPanelSource x:Uid="ID_AvaTools_DataExport_Source" KeyTip="E" Title="Data Export">
+        <local:NWRibbonButton x:Uid="ID_AvaTools_ExportParameters_Button" Id="ID_AvaTools_ExportParameters"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="C" />
+        <local:NWRibbonButton x:Uid="ID_AvaTools_ExportSelectionTree_Button" Id="ID_AvaTools_ExportSelectionTree"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="T" />
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="ID_AvaTools_DataLink_Panel">
+      <RibbonPanelSource x:Uid="ID_AvaTools_DataLink_Source" KeyTip="L" Title="Data Link">
+        <local:NWRibbonButton x:Uid="ID_AvaTools_DataToolsLink_Button" Id="ID_AvaTools_DataToolsLink"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="D" />
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="ID_AvaTools_Appearance_Panel">
+      <RibbonPanelSource x:Uid="ID_AvaTools_Appearance_Source" KeyTip="A" Title="Appearance">
+        <local:NWRibbonButton x:Uid="ID_AvaTools_ColorByCategory_Button" Id="ID_AvaTools_ColorByCategory"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="O" />
+        <local:NWRibbonButton x:Uid="ID_AvaTools_Transparency_Button" Id="ID_AvaTools_Transparency"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="R" />
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="ID_AvaTools_Exchange_Panel">
+      <RibbonPanelSource x:Uid="ID_AvaTools_Exchange_Source" KeyTip="X" Title="Exchange">
+        <local:NWRibbonButton x:Uid="ID_AvaTools_ExportIfc_Button" Id="ID_AvaTools_ExportIfc"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="I" />
+        <local:NWRibbonButton x:Uid="ID_AvaTools_ExportDwg_Button" Id="ID_AvaTools_ExportDwg"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="G" />
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="ID_AvaTools_Browse_Panel">
+      <RibbonPanelSource x:Uid="ID_AvaTools_Browse_Source" KeyTip="B" Title="Browse">
+        <local:NWRibbonButton x:Uid="ID_AvaTools_PropertiesBrowser_Button" Id="ID_AvaTools_PropertiesBrowser"
+                              Size="Large" ShowText="True" Orientation="Vertical" KeyTip="P" />
+      </RibbonPanelSource>
+    </RibbonPanel>
+  </RibbonTab>
+</RibbonControl>

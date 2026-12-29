@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+    SchemaVersion="1.0"
+    AutodeskProduct="NWF"
+    AppVersion="__VERSION__"
+    FriendlyVersion="__VERSION__"
+    ProductType="Application"
+    SupportedLocales="Enu"
+    AppNameSpace="avatools.categoryparameterexport"
+    Name="AVA Tools"
+    Description="AVA Tools for Navisworks: data export to Excel (category parameters, Selection Tree, DataTools link), model exchange (IFC, DWG / DXF), appearance tools and the Properties Browser."
+    Author="AVA Tools"
+    ProductCode="{6C1E2B7A-4F3D-4E61-9A57-2D6C0B8E3A41}">
+  <CompanyDetails Name="AVA Tools" />
+  <Components Description="Navisworks Manage 2027">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN" SeriesMin="Nw24" SeriesMax="Nw24" />
+    <ComponentEntry
+        AppName="CategoryParameterExport"
+        Version="__VERSION__"
+        AppType="ManagedPlugin"
+        ModuleName="./Contents/CategoryParameterExport/CategoryParameterExport.dll"
+        AppDescription="AVA Tools ribbon tab: Export Category Parameters, Export Selection Tree, DataTools Link Table, Colour by Category, Transparency, Export to IFC, Export to DWG / DXF, Properties Browser panel" />
+  </Components>
+</ApplicationPackage>

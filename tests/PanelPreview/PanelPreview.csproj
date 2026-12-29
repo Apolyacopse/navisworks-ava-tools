@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Navisworks-free preview of the AVA Properties Browser panel: hosts the real PropertiesBrowserControl the way a
+       Navisworks dock pane does (control added to a host panel, no Dock set by the host), fills it from a fixture and
+       saves PNG screenshots. Runs on Windows (.NET 4.8) or under Mono + Xvfb. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <PanelSource Condition="'$(PanelSource)' == ''">..\..\src\CategoryParameterExport\Plugin\PropertiesBrowserControl.cs</PanelSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="$(PanelSource)" Link="Plugin\PropertiesBrowserControl.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\DsStyle.cs" Link="Plugin\DsStyle.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\TransparencyForms.cs" Link="Plugin\TransparencyForms.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\IfcExportForms.cs" Link="Plugin\IfcExportForms.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\DxfExportForms.cs" Link="Plugin\DxfExportForms.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\ExportDialogBase.cs" Link="Plugin\ExportDialogBase.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\DsControls.cs" Link="Plugin\DsControls.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\DsInputs.cs" Link="Plugin\DsInputs.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\TreeExportDialog.cs" Link="Plugin\TreeExportDialog.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\ColorByCategoryForms.cs" Link="Plugin\ColorByCategoryForms.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\ParameterPickerDialog.cs" Link="Plugin\ParameterPickerDialog.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\CategoryPickerDialog.cs" Link="Plugin\CategoryPickerDialog.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\ResultDialog.cs" Link="Plugin\ResultDialog.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Plugin\ScopeDialog.cs" Link="Plugin\ScopeDialog.cs" />
+    <Compile Include="..\..\src\CategoryParameterExport\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+  </ItemGroup>
+</Project>

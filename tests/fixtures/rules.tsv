@@ -1,0 +1,90 @@
+M	Lookup and exclusion rules (1.17.1)	rules.nwd	11
+E	1	model unit (fixture)
+S	Item
+P	Name	Pipe Types	0	
+P	Type	Pipes: Pipe Types: Std	0	
+S	Element
+P	Category	Pipes	0	
+P	Family	Pipe Types	0	
+P	Type	Std	0	
+P	Length	2,000 m	0	
+P	Size	65 mmø	0	
+S	Reference Level
+P	Family	Level	0	
+P	Name	GF	0	
+P	Comments	level comment	0	
+E	2	model unit (fixture)
+S	Item
+P	Type	Center Line	0	
+S	Element
+P	Category	Center Line	0	
+P	Length	2,000 m	0	
+P	Size	65 mmø	0	
+S	Reference Level
+P	Family	Level	0	
+E	3	model unit (fixture)
+S	Item
+P	Type	Center line	0	
+S	Element
+P	Category	Center line	0	
+P	Length	1,000 m	0	
+S	Level
+P	Family	Level	0	
+E	4	model unit (fixture)
+S	Item
+P	Name	Box	0	
+P	Type	Generic Models	0	
+S	Element
+P	Category	Generic Models	0	
+S	Reference Level
+P	Family	Level	0	
+E	5	model unit (fixture)
+S	Item
+P	Name	Box 2	0	
+S	Element
+P	Category	Generic models	0	
+P	Family	Box	0	
+P	Type	A	0	
+E	6	model unit (fixture)
+S	Element
+P	Category	Pipe Insulations	0	
+P	Length	1,000 m	0	
+S	System Type
+P	Type Comments	Spec: 10S1	0	
+P	Family	Piping System	0	
+E	7	model unit (fixture)
+S	Element
+P	Category	Doors	0	
+P	Family	Door	0	
+P	Type	D1	0	
+S	Revit Type
+P	Description	Single leaf	0	
+S	Wall
+P	Comments	host wall comment	0	
+E	8	model unit (fixture)
+S	Element
+P	Category	Rooms	0	
+P	Name	Room 1	0	
+S	Level
+P	Family	Level	0	
+E	9	model unit (fixture)
+S	Element
+P	Category	Cable Trays	0	
+P	Family	Tray	0	
+P	Type	T	0	
+P	Length	4,225 m	0	
+E	10	model unit (fixture)
+S	Element
+P	Category	Furniture	0	
+P	Name	Chair 1	0	
+S	Revit Type
+P	Family	Chair	0	
+P	Type	Oak	0	
+S	Material
+P	Family	Wood	0	
+E	11	model unit (fixture)
+S	Element
+P	Category	Cable Trays	0	
+P	Family	Tray	0	
+P	Type	T2	0	
+P	Length	0,005 m	0	

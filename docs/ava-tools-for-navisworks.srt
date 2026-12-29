@@ -1,0 +1,59 @@
+1
+00:00:00,600 --> 00:00:05,092
+Everything in your Navisworks model, as Excel, IFC and DWG.
+
+2
+00:00:05,472 --> 00:00:08,828
+This is AVA Tools, a free add-in for Navisworks Manage.
+
+3
+00:00:10,328 --> 00:00:11,870
+Choose what to export, and click.
+
+4
+00:00:12,250 --> 00:00:16,673
+Files, layers and groups are opened for you, so you get elements, not folders.
+
+5
+00:00:18,173 --> 00:00:22,596
+Each category gets its own sheet, with one row per element and every property.
+
+6
+00:00:24,096 --> 00:00:27,429
+The bill of quantities adds them up by family, type and size.
+
+7
+00:00:27,809 --> 00:00:31,662
+Its totals are live Excel formulas, so you can trace every number.
+
+8
+00:00:33,162 --> 00:00:38,121
+The Type Catalogue shows a 3D picture of every type, drawn from the model itself.
+
+9
+00:00:40,071 --> 00:00:44,992
+And it points out what needs attention: a repeated mark, or a sprinkler modelled twice.
+
+10
+00:00:46,492 --> 00:00:51,871
+Export to IFC keeps the structure: classes, types, storeys, systems and quantities.
+
+11
+00:00:53,371 --> 00:00:59,778
+Export to DWG puts every category on its own layer, and repeated objects become blocks.
+
+12
+00:01:01,278 --> 00:01:05,169
+You can also colour the model by category, and set the colours back again.
+
+13
+00:01:06,669 --> 00:01:08,170
+It is free and open source.
+
+14
+00:01:08,550 --> 00:01:14,139
+So far it has been used in Navisworks Manage 2027. Feedback is welcome.
+
+15
+00:01:14,519 --> 00:01:15,758
+The link is in the post.

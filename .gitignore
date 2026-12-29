@@ -1,0 +1,6 @@
+_deploy_backups/
+deploy_log.csv
+__pycache__/
+bin/
+obj/
+.vs/
